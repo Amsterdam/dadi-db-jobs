@@ -27,7 +27,7 @@ dev = [
     "requests-mock==1.12.1",
     "ruff==0.17.6",
     "termcolor==3.3.0",
-    "ty>=0.0.107",
+    "ty>=1.2.0",
 ]
 
 [tool.uv.build-backend]
