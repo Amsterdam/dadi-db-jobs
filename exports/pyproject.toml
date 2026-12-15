@@ -25,9 +25,9 @@ dev = [
     "pytest-cov==7.1.0",
     "pytest-sugar==1.1.1",
     "requests-mock==1.12.1",
-    "ruff==0.17.6",
-    "termcolor==3.3.0",
-    "ty>=1.2.0",
+    "ruff==0.17.7",
+    "termcolor==3.4.0",
+    "ty>=1.4.0",
 ]
 
 [tool.uv.build-backend]
